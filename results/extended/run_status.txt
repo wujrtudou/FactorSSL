@@ -1,0 +1,3 @@
+COMPLETE 15824 / 16000
+INCOMPLETE 176; PENDING 0
+Only complete paired replications enter primary summary; incomplete scenarios are provisional.

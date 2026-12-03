@@ -1,0 +1,14 @@
+sysname: Windows
+release: 10 x64
+version: build 26100
+nodename: SMP-JQB4DZ3
+machine: x86-64
+login: uqjwu15
+user: uqjwu15
+effective_user: uqjwu15
+CPU: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+workers requested: 12
+workers used: 12
+thread env: 1,1,1
+logical cores: 24
+BLAS thread environment set; actual count not verified for an already-running RStudio session.
