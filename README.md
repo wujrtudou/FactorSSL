@@ -1,7 +1,7 @@
 
 # FactorSSL — Monte Carlo Simulation
 
-This standalone R simulation project accompanies Section 5 of *High-Dimensional Semi-Supervised Classification under Informative Label Missingness*. It requires R >= 3.6 and uses only base R, `parallel`, and `tools`. No real-data inputs or historical results are required. The core estimator files (`R/core_model.R`, `R/optimizer.R`, and `R/load_all.R`) are unchanged from the supplied FactorSSL.zip archive and can be verified against `ORIGINAL_ESTIMATOR_SHA256.txt`. The remaining files provide the simulation infrastructure.
+This standalone R simulation project accompanies Section 5 of *High-Dimensional Semi-Supervised Classification under Informative Label Missingness*. It requires R >= 3.6 and uses only base R, `parallel`, and `tools`.  The core estimator files (`R/core_model.R`, `R/optimizer.R`, and `R/load_all.R`) are unchanged from the supplied FactorSSL.zip archive and can be verified against `ORIGINAL_ESTIMATOR_SHA256.txt`. The remaining files provide the simulation infrastructure.
 
 ## 1. Getting started
 
